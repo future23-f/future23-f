@@ -2,7 +2,7 @@
 # Hi, I'm Klejdi 👋
 
 Computer & Electronic Systems Engineering student at the International Hellenic University, Thessaloniki.
-I build web apps, desktop apps and microcontroller projects.
+I build web and desktop apps, mostly in Python and JavaScript.
 
 
 

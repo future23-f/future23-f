@@ -13,7 +13,7 @@ I build web and desktop apps, mostly in Python and JavaScript.
 - **[timetable2ics](https://github.com/future23-f/timetable2ics)**: turns a university timetable into a calendar file
 - **[BUDGETTRACK](https://github.com/future23-f/BUDGETTRACK)** · [Live](https://future23-f.github.io/BUDGETTRACK/): browser budget tracker that exports to Excel
 - **[StudyManagment](https://github.com/future23-f/StudyManagment)**: study organiser with a timer, progress tracking and file storage for each subject (Python, SQLite)
-- ** [Bootable USB guide](https://bootable-usb-guide.klejdi.dev/)**:A step by step guide for bootable usb using rufus .
+- **[Bootable USB guide][Live](https://bootable-usb-guide.klejdi.dev/)**:A step by step guide for bootable usb using rufus .
 
  
 <!--
